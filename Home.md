@@ -6,7 +6,9 @@ By Derek Hollenbeck, Daniel Schloesser, Taran Rallings, Chris Kello at Universit
 This page is designed to track progress of the project.
 
 ## Project Notes
-
+### 8/30/2018
+Began running 100 trail simulations for each mechanism (i.e. cohesion, correlation). This is repeated for different turn-angle values beginning with the pure random walk case of +/ 180deg.
 ### 8/29/2018
 The simulation method for correlation has been updated to include:
-* weighted average 
+* weighted average between user heading and overall group heading
+* use value -1 for weighted average by group number 
