@@ -1,3 +1,4 @@
+[Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
 ## Project Notes
 ### 8/30/2018
 Began running trail simulations for each mechanism (i.e. cohesion, correlation). This is repeated for different turn-angle values beginning with the pure random walk case of +/ 180deg.
