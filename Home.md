@@ -8,4 +8,6 @@ This page is designed to track progress of the project.
 This project involves research into the collective behavior of vultures searching for food. The simulations and experiments are run on an agent-based-modeling (ABM) platform called Netlogo. The project looks how mechanistic rules such as group correlation and group cohesion play a role in search efficiency.
 
 Contents
-1. [Project Updates](https://github.com/dhollenbeck1/collectiveForaging/wiki/Project-Updates)
+1. [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
+2. [Project Updates](https://github.com/dhollenbeck1/collectiveForaging/wiki/Project-Updates)
+3. [Results](https://github.com/dhollenbeck1/collectiveForaging/wiki/Results)
