@@ -5,6 +5,6 @@
 ![](https://ucmerced.box.com/shared/static/an5ugx574y6kfiwd4lvre24cfmx3moa0.png)
 The above image shows the results when the turn-angle = 180. The target count seems to be increased when cohesion and correlation are turned on as well as efficiency. 
 ## Correlated Walk (turn-angle = 90)
-in-progress
+![](https://ucmerced.box.com/shared/static/0vlmjf593aa20qamx1997eay1xv7vizy.png)
 ## Strongly Correlated Walk (Turn-angle = 45)
-in-progress
+![](https://ucmerced.box.com/shared/static/f6vdgo2pexlsmmbguheql3d93oqxevez.png)
