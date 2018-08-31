@@ -1,8 +1,12 @@
 [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
 [Results](https://github.com/dhollenbeck1/collectiveForaging/wiki/Results)
 ## Project Notes
+
+### 8/31/2018
+Finished with trail simulations and posted in results section of wiki. The explanation of the results is not well understood. The purely random walk case shows the cohesion and alignment mechanisms have clearly increased the efficiency. When the random walk becomes more and more correlated it seems the alignment mechanism has no impact. 
+
 ### 8/30/2018
-Began running trail simulations for each mechanism (i.e. cohesion, correlation). This is repeated for different turn-angle values beginning with the pure random walk case of +/ 180deg.
+Began running trail simulations for each mechanism (i.e. cohesion, alignment). This is repeated for different turn-angle values beginning with the pure random walk case of +/ 180deg.
 * steps: 20000
 * vultures: 10
 * trails: 100
@@ -11,6 +15,6 @@ Began running trail simulations for each mechanism (i.e. cohesion, correlation).
 * total steps: 240 Million
 
 ### 8/29/2018
-The simulation method for correlation has been updated to include:
+The simulation method for alignment has been updated to include:
 * weighted average between user heading and overall group heading
 * use value -1 for weighted average by group number 
