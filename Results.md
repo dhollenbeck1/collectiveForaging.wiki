@@ -3,7 +3,7 @@
 # Results
 ## Random Walk (turn-angle = 180)
 ![](https://ucmerced.box.com/shared/static/an5ugx574y6kfiwd4lvre24cfmx3moa0.png)
-The above image shows the results when the turn-angle = 180. The target count seems to be increased when cohesion and correlation are turned on as well as efficiency. 
+The above image shows the results when the turn-angle = 180. The target count and efficiency seems to be increased when cohesion and alignment are turned on. 
 ## Correlated Walk (turn-angle = 90)
 ![](https://ucmerced.box.com/shared/static/0vlmjf593aa20qamx1997eay1xv7vizy.png)
 ## Strongly Correlated Walk (Turn-angle = 45)
