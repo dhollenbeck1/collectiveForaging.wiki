@@ -5,7 +5,7 @@ By Derek Hollenbeck, Daniel Schloesser, Taran Rallings, Chris Kello at Universit
 
 This page is designed to track progress of the project.
 
-This project involves research into the collective behavior of vultures searching for food. The simulations and experiments are run on an agent-based-modeling (ABM) platform called Netlogo. The project looks how mechanistic rules such as group correlation and group cohesion play a role in search efficiency.
+This project involves research into the collective behavior of vultures searching for food. The simulations and experiments are run on an agent-based-modeling (ABM) platform called Netlogo. The project looks how mechanistic rules such as group alignment and group cohesion play a role in search efficiency.
 
 Contents
 1. [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
