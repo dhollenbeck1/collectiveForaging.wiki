@@ -11,3 +11,4 @@ Contents
 1. [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
 2. [Project Updates](https://github.com/dhollenbeck1/collectiveForaging/wiki/Project-Updates)
 3. [Results](https://github.com/dhollenbeck1/collectiveForaging/wiki/Results)
+4. [Methods](https://github.com/dhollenbeck1/collectiveForaging/wiki/Method)
