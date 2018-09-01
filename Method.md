@@ -1,5 +1,11 @@
 [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki) [Project Updates](https://github.com/dhollenbeck1/collectiveForaging/wiki/Project-Updates) [Results](https://github.com/dhollenbeck1/collectiveForaging/wiki/Results)
 # Method
+The method includes three mechanisms: vulture chaining, cohesion, and alignment. The vulture chaining uses the visual cue from when vultures see food. They dive down at fast rates to capture a food target. Other vultures see this rapid descent as an indication of food. Cohesion used the concept from the Lennard-Jones potential used in various swarming literature which is initially used in describing bonds between molecules. Both of these concepts can be seen below. 
+
+![](https://ucmerced.box.com/shared/static/ymqbkzbdid3cbqhhh1jl6c0d1kv76smw.png)
+
+The alignment mechanism takes the sum of all the agents in visible range and is used to calculate the new heading. 
+
 ## Nomenclature
  * <a href="https://www.codecogs.com/eqnedit.php?latex=\vec{d}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\vec{d}" title="\vec{d}" /></a> : direction vector
  * <a href="https://www.codecogs.com/eqnedit.php?latex=\alpha" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha" title="\alpha" /></a> : weight for alignment 
