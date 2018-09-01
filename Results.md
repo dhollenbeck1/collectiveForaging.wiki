@@ -1,6 +1,6 @@
 [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
 [Updates](https://github.com/dhollenbeck1/collectiveForaging/wiki/Project-Updates)
-[Methods](https://github.com/dhollenbeck1/collectiveForaging/wiki/Methods)
+[Method](https://github.com/dhollenbeck1/collectiveForaging/wiki/Method)
 # Results
 ## Random Walk (turn-angle = 180)
 ![](https://ucmerced.box.com/shared/static/an5ugx574y6kfiwd4lvre24cfmx3moa0.png)
