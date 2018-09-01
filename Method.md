@@ -1,5 +1,5 @@
 
 # Method
 ## Nomenclature
- * \vec{d} : direction vector
+ * $\vec{d}$: direction vector
 ## Basic equations
