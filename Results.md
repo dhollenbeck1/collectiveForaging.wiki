@@ -7,7 +7,7 @@
 ## Version: vultures_ver3.nlogo
 coming soon
 
-## Version vultures_user.nlogo
+## Version: vultures_user.nlogo
 
 ### Random Walk (turn-angle = 180)
 ![](https://ucmerced.box.com/shared/static/an5ugx574y6kfiwd4lvre24cfmx3moa0.png)
