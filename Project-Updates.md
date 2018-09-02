@@ -1,6 +1,8 @@
 [Home](https://github.com/dhollenbeck1/collectiveForaging/wiki)
 [Results](https://github.com/dhollenbeck1/collectiveForaging/wiki/Results)
 ## Project Notes
+### 9/2/2018
+Uploaded a new version of the code. Few bugs with the user part but simulation looks good. The cohesion equation was reworked based on a paper by K.Copenhagen et al - self-organized sorting limits behavioral variability in swarms. 
 
 ### 8/31/2018
 Finished with trail simulations and posted in results section of wiki. The explanation of the results is not well understood. The purely random walk case shows the cohesion and alignment mechanisms have clearly increased the efficiency. When the random walk becomes more and more correlated it seems the alignment mechanism has no impact. 
