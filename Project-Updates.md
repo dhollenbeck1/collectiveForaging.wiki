@@ -12,7 +12,8 @@ Will begin running simulations again.
 * vultures: 10
 * trails: 500
 * permutations: 4
-* angles: 180  
+* angles: 180 
+* search area: *150, 100, *50 (*maybe) 
 
 ### 9/1/2018
 Uploaded a new version of the code. Few bugs with the user part but simulation looks good. The cohesion equation was reworked based on a paper by K.Copenhagen et al - self-organized sorting limits behavioral variability in swarms. 
