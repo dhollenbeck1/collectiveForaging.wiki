@@ -3,7 +3,16 @@
 ## Project Notes
 
 ### 9/2/2018
-Patched the user issues with cohesion. Also managed to suppress the boundary oscillations by limiting the s_ij distance. If this distance is too small the component for the direction vector from cohesion is very large and when you cross over the boundary the direction switches. This induces an oscillation and it seems it cannot jump out of that state unless the component is reduced. 
+Patched the user issues with cohesion. Also managed to suppress the boundary oscillations by limiting the s_ij distance. If this distance is too small the component for the direction vector from cohesion is very large and when you cross over the boundary the direction switches. This induces an oscillation and it seems it cannot jump out of that state unless the component is reduced.
+
+Also updated the user and vulture heading plots. It is worth noting that when the user stays on one direction and cohesion/alignment is on the histogram or pdf is mixture of uniform and Gaussian. 
+
+Will begin running simulations again. 
+* steps: 10000
+* vultures: 10
+* trails: 500
+* permutations: 4
+* angles: 180  
 
 ### 9/1/2018
 Uploaded a new version of the code. Few bugs with the user part but simulation looks good. The cohesion equation was reworked based on a paper by K.Copenhagen et al - self-organized sorting limits behavioral variability in swarms. 
