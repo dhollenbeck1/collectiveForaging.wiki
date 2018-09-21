@@ -6,6 +6,8 @@
 
 ## Version: vultures_ver3.nlogo
 ![](https://ucmerced.box.com/shared/static/r75fm116yhdpdmz521b97bg648n47pu6.png)
+Looking at the heading change for one simulation run we get the results below. 
+![](https://ucmerced.box.com/shared/static/tsgbhm8p7q426nly2wpkevkbaui7xliy.png)
 
 ## Version: vultures_user.nlogo
 
